@@ -9,7 +9,7 @@ namespace genericclass
     class myclass<T>
     {
         T a;
-        internal myclass(T a)
+        internal myclass(T a)    //generic constructor
         {
             this.a = a;
         }
